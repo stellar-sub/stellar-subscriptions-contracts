@@ -223,7 +223,7 @@ jobs:
           exit $STATUS
 
       - name: Upload wasm size artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: wasm-sizes
           path: wasm-sizes.json
