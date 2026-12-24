@@ -59,7 +59,7 @@ jobs:
 
       - name: Upload verification output
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: keepalive-verify-output
           path: verify-output.json
