@@ -63,7 +63,7 @@ jobs:
       # Create (or update if re-run) a GitHub release for the tag and attach
       # every file from release-artifacts/ as a release asset.
       - name: Create GitHub release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           name: "${{ github.ref_name }}"
           body: |
